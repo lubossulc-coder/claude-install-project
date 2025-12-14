@@ -1,0 +1,392 @@
+[
+  {
+    "wikiartId": "starry-night-1889",
+    "title": "Hvězdná noc",
+    "artist": "Vincent van Gogh",
+    "year": 1889,
+    "style": "Post-Impressionism",
+    "genre": "Landscape",
+    "imageUrl": "https://uploads6.wikiart.org/images/vincent-van-gogh/the-starry-night-1889(1).jpg",
+    "imageUrlHighRes": "https://uploads6.wikiart.org/00142/images/vincent-van-gogh/the-starry-night-1889(1).jpg!Large.jpg"
+  },
+  {
+    "wikiartId": "the-scream-1893",
+    "title": "Výkřik",
+    "artist": "Edvard Munch",
+    "year": 1893,
+    "style": "Expressionism",
+    "genre": "Symbolic painting",
+    "imageUrl": "https://uploads4.wikiart.org/images/edvard-munch/the-scream-1893(2).jpg",
+    "imageUrlHighRes": "https://uploads4.wikiart.org/00142/images/edvard-munch/the-scream-1893(2).jpg!Large.jpg"
+  },
+  {
+    "wikiartId": "the-kiss-1908",
+    "title": "Polibek",
+    "artist": "Gustav Klimt",
+    "year": 1908,
+    "style": "Art Nouveau",
+    "genre": "Symbolic painting",
+    "imageUrl": "https://uploads0.wikiart.org/images/gustav-klimt/the-kiss-1908.jpg",
+    "imageUrlHighRes": "https://uploads0.wikiart.org/00142/images/gustav-klimt/the-kiss-1908.jpg!Large.jpg"
+  },
+  {
+    "wikiartId": "the-persistence-of-memory-1931",
+    "title": "Stálost paměti",
+    "artist": "Salvador Dalí",
+    "year": 1931,
+    "style": "Surrealism",
+    "genre": "Symbolic painting",
+    "imageUrl": "https://uploads7.wikiart.org/images/salvador-dali/the-persistence-of-memory-1931.jpg",
+    "imageUrlHighRes": "https://uploads7.wikiart.org/00142/images/salvador-dali/the-persistence-of-memory-1931.jpg!Large.jpg"
+  },
+  {
+    "wikiartId": "girl-with-a-pearl-earring-1665",
+    "title": "Dívka s perlou",
+    "artist": "Johannes Vermeer",
+    "year": 1665,
+    "style": "Baroque",
+    "genre": "Portrait",
+    "imageUrl": "https://uploads2.wikiart.org/images/johannes-vermeer/girl-with-a-pearl-earring.jpg",
+    "imageUrlHighRes": "https://uploads2.wikiart.org/00142/images/johannes-vermeer/girl-with-a-pearl-earring.jpg!Large.jpg"
+  },
+  {
+    "wikiartId": "water-lilies-1906",
+    "title": "Lekníny",
+    "artist": "Claude Monet",
+    "year": 1906,
+    "style": "Impressionism",
+    "genre": "Flower painting",
+    "imageUrl": "https://uploads1.wikiart.org/images/claude-monet/water-lilies-1906.jpg",
+    "imageUrlHighRes": "https://uploads1.wikiart.org/00142/images/claude-monet/water-lilies-1906.jpg!Large.jpg"
+  },
+  {
+    "wikiartId": "guernica-1937",
+    "title": "Guernica",
+    "artist": "Pablo Picasso",
+    "year": 1937,
+    "style": "Cubism",
+    "genre": "History painting",
+    "imageUrl": "https://uploads6.wikiart.org/images/pablo-picasso/guernica-1937-1.jpg",
+    "imageUrlHighRes": "https://uploads6.wikiart.org/00142/images/pablo-picasso/guernica-1937-1.jpg!Large.jpg"
+  },
+  {
+    "wikiartId": "cafe-terrace-at-night-1888",
+    "title": "Terasa kavárny v noci",
+    "artist": "Vincent van Gogh",
+    "year": 1888,
+    "style": "Post-Impressionism",
+    "genre": "Cityscape",
+    "imageUrl": "https://uploads8.wikiart.org/images/vincent-van-gogh/cafe-terrace-place-du-forum-arles-1888(1).jpg",
+    "imageUrlHighRes": "https://uploads8.wikiart.org/00142/images/vincent-van-gogh/cafe-terrace-place-du-forum-arles-1888(1).jpg!Large.jpg"
+  },
+  {
+    "wikiartId": "the-great-wave-1831",
+    "title": "Velká vlna",
+    "artist": "Katsushika Hokusai",
+    "year": 1831,
+    "style": "Ukiyo-e",
+    "genre": "Marina",
+    "imageUrl": "https://uploads0.wikiart.org/images/katsushika-hokusai/the-great-wave-off-kanagawa-1831.jpg",
+    "imageUrlHighRes": "https://uploads0.wikiart.org/00142/images/katsushika-hokusai/the-great-wave-off-kanagawa-1831.jpg!Large.jpg"
+  },
+  {
+    "wikiartId": "sunflowers-1888",
+    "title": "Slunečnice",
+    "artist": "Vincent van Gogh",
+    "year": 1888,
+    "style": "Post-Impressionism",
+    "genre": "Flower painting",
+    "imageUrl": "https://uploads4.wikiart.org/images/vincent-van-gogh/sunflowers-1888(1).jpg",
+    "imageUrlHighRes": "https://uploads4.wikiart.org/00142/images/vincent-van-gogh/sunflowers-1888(1).jpg!Large.jpg"
+  },
+  {
+    "wikiartId": "the-birth-of-venus-1879",
+    "title": "Zrození Venuše",
+    "artist": "William-Adolphe Bouguereau",
+    "year": 1879,
+    "style": "Academicism",
+    "genre": "Mythological painting",
+    "imageUrl": "https://uploads4.wikiart.org/images/william-adolphe-bouguereau/the-birth-of-venus-1879.jpg",
+    "imageUrlHighRes": "https://uploads4.wikiart.org/00142/images/william-adolphe-bouguereau/the-birth-of-venus-1879.jpg!Large.jpg"
+  },
+  {
+    "wikiartId": "impression-sunrise-1872",
+    "title": "Imprese, východ slunce",
+    "artist": "Claude Monet",
+    "year": 1872,
+    "style": "Impressionism",
+    "genre": "Marina",
+    "imageUrl": "https://uploads7.wikiart.org/images/claude-monet/impression-sunrise.jpg",
+    "imageUrlHighRes": "https://uploads7.wikiart.org/00142/images/claude-monet/impression-sunrise.jpg!Large.jpg"
+  },
+  {
+    "wikiartId": "nighthawks-1942",
+    "title": "Noční dravci",
+    "artist": "Edward Hopper",
+    "year": 1942,
+    "style": "New Realism",
+    "genre": "Genre painting",
+    "imageUrl": "https://uploads8.wikiart.org/images/edward-hopper/nighthawks.jpg",
+    "imageUrlHighRes": "https://uploads8.wikiart.org/00142/images/edward-hopper/nighthawks.jpg!Large.jpg"
+  },
+  {
+    "wikiartId": "the-son-of-man-1964",
+    "title": "Syn člověka",
+    "artist": "René Magritte",
+    "year": 1964,
+    "style": "Surrealism",
+    "genre": "Portrait",
+    "imageUrl": "https://uploads5.wikiart.org/images/rene-magritte/son-of-man-1964(1).jpg",
+    "imageUrlHighRes": "https://uploads5.wikiart.org/00142/images/rene-magritte/son-of-man-1964(1).jpg!Large.jpg"
+  },
+  {
+    "wikiartId": "american-gothic-1930",
+    "title": "Americká gotika",
+    "artist": "Grant Wood",
+    "year": 1930,
+    "style": "Regionalism",
+    "genre": "Portrait",
+    "imageUrl": "https://uploads4.wikiart.org/images/grant-wood/american-gothic.jpg",
+    "imageUrlHighRes": "https://uploads4.wikiart.org/00142/images/grant-wood/american-gothic.jpg!Large.jpg"
+  },
+  {
+    "wikiartId": "wanderer-above-the-sea-of-fog-1818",
+    "title": "Poutník nad mořem mlhy",
+    "artist": "Caspar David Friedrich",
+    "year": 1818,
+    "style": "Romanticism",
+    "genre": "Landscape",
+    "imageUrl": "https://uploads6.wikiart.org/images/caspar-david-friedrich/the-wanderer-above-the-sea-of-fog.jpg",
+    "imageUrlHighRes": "https://uploads6.wikiart.org/00142/images/caspar-david-friedrich/the-wanderer-above-the-sea-of-fog.jpg!Large.jpg"
+  },
+  {
+    "wikiartId": "marilyn-diptych-1962",
+    "title": "Marilyn Diptych",
+    "artist": "Andy Warhol",
+    "year": 1962,
+    "style": "Pop Art",
+    "genre": "Portrait",
+    "imageUrl": "https://uploads5.wikiart.org/images/andy-warhol/marilyn-diptych-1962.jpg",
+    "imageUrlHighRes": "https://uploads5.wikiart.org/00142/images/andy-warhol/marilyn-diptych-1962.jpg!Large.jpg"
+  },
+  {
+    "wikiartId": "a-sunday-on-la-grande-jatte-1886",
+    "title": "Nedělní odpoledne na ostrově Grande Jatte",
+    "artist": "Georges Seurat",
+    "year": 1886,
+    "style": "Pointillism",
+    "genre": "Genre painting",
+    "imageUrl": "https://uploads2.wikiart.org/images/georges-seurat/a-sunday-on-la-grande-jatte-1886-1.jpg",
+    "imageUrlHighRes": "https://uploads2.wikiart.org/00142/images/georges-seurat/a-sunday-on-la-grande-jatte-1886-1.jpg!Large.jpg"
+  },
+  {
+    "wikiartId": "the-dance-1910",
+    "title": "Tanec",
+    "artist": "Henri Matisse",
+    "year": 1910,
+    "style": "Fauvism",
+    "genre": "Genre painting",
+    "imageUrl": "https://uploads7.wikiart.org/images/henri-matisse/dance-ii.jpg",
+    "imageUrlHighRes": "https://uploads7.wikiart.org/00142/images/henri-matisse/dance-ii.jpg!Large.jpg"
+  },
+  {
+    "wikiartId": "composition-viii-1923",
+    "title": "Kompozice VIII",
+    "artist": "Wassily Kandinsky",
+    "year": 1923,
+    "style": "Abstract Art",
+    "genre": "Abstract",
+    "imageUrl": "https://uploads0.wikiart.org/images/wassily-kandinsky/composition-viii-1923.jpg",
+    "imageUrlHighRes": "https://uploads0.wikiart.org/00142/images/wassily-kandinsky/composition-viii-1923.jpg!Large.jpg"
+  },
+  {
+    "wikiartId": "self-portrait-1889",
+    "title": "Autoportrét",
+    "artist": "Vincent van Gogh",
+    "year": 1889,
+    "style": "Post-Impressionism",
+    "genre": "Self-portrait",
+    "imageUrl": "https://uploads3.wikiart.org/images/vincent-van-gogh/self-portrait-1889-1.jpg",
+    "imageUrlHighRes": "https://uploads3.wikiart.org/00142/images/vincent-van-gogh/self-portrait-1889-1.jpg!Large.jpg"
+  },
+  {
+    "wikiartId": "les-demoiselles-d-avignon-1907",
+    "title": "Avignonské slečny",
+    "artist": "Pablo Picasso",
+    "year": 1907,
+    "style": "Cubism",
+    "genre": "Nude painting",
+    "imageUrl": "https://uploads3.wikiart.org/images/pablo-picasso/the-girls-of-avignon-1907.jpg",
+    "imageUrlHighRes": "https://uploads3.wikiart.org/00142/images/pablo-picasso/the-girls-of-avignon-1907.jpg!Large.jpg"
+  },
+  {
+    "wikiartId": "bal-du-moulin-de-la-galette-1876",
+    "title": "Ples v Moulin de la Galette",
+    "artist": "Pierre-Auguste Renoir",
+    "year": 1876,
+    "style": "Impressionism",
+    "genre": "Genre painting",
+    "imageUrl": "https://uploads1.wikiart.org/images/pierre-auguste-renoir/dance-at-the-moulin-de-la-galette-1876.jpg",
+    "imageUrlHighRes": "https://uploads1.wikiart.org/00142/images/pierre-auguste-renoir/dance-at-the-moulin-de-la-galette-1876.jpg!Large.jpg"
+  },
+  {
+    "wikiartId": "the-sleeping-gypsy-1897",
+    "title": "Spící cikánka",
+    "artist": "Henri Rousseau",
+    "year": 1897,
+    "style": "Naïve Art",
+    "genre": "Genre painting",
+    "imageUrl": "https://uploads3.wikiart.org/images/henri-rousseau/the-sleeping-gypsy-1897.jpg",
+    "imageUrlHighRes": "https://uploads3.wikiart.org/00142/images/henri-rousseau/the-sleeping-gypsy-1897.jpg!Large.jpg"
+  },
+  {
+    "wikiartId": "portrait-of-adele-bloch-bauer-1907",
+    "title": "Portrét Adele Bloch-Bauer I",
+    "artist": "Gustav Klimt",
+    "year": 1907,
+    "style": "Art Nouveau",
+    "genre": "Portrait",
+    "imageUrl": "https://uploads5.wikiart.org/images/gustav-klimt/portrait-of-adele-bloch-bauer-i-1907.jpg",
+    "imageUrlHighRes": "https://uploads5.wikiart.org/00142/images/gustav-klimt/portrait-of-adele-bloch-bauer-i-1907.jpg!Large.jpg"
+  },
+  {
+    "wikiartId": "the-two-fridas-1939",
+    "title": "Dvě Fridy",
+    "artist": "Frida Kahlo",
+    "year": 1939,
+    "style": "Surrealism",
+    "genre": "Self-portrait",
+    "imageUrl": "https://uploads2.wikiart.org/images/magdalena-carmen-frieda-kahlo-y-calderon/the-two-fridas-1939.jpg",
+    "imageUrlHighRes": "https://uploads2.wikiart.org/00142/images/magdalena-carmen-frieda-kahlo-y-calderon/the-two-fridas-1939.jpg!Large.jpg"
+  },
+  {
+    "wikiartId": "campbell-soup-cans-1962",
+    "title": "Plechovky polévek Campbell",
+    "artist": "Andy Warhol",
+    "year": 1962,
+    "style": "Pop Art",
+    "genre": "Still life",
+    "imageUrl": "https://uploads8.wikiart.org/images/andy-warhol/campbells-soup-cans-1962.jpg",
+    "imageUrlHighRes": "https://uploads8.wikiart.org/00142/images/andy-warhol/campbells-soup-cans-1962.jpg!Large.jpg"
+  },
+  {
+    "wikiartId": "irises-1889",
+    "title": "Kosatce",
+    "artist": "Vincent van Gogh",
+    "year": 1889,
+    "style": "Post-Impressionism",
+    "genre": "Flower painting",
+    "imageUrl": "https://uploads4.wikiart.org/images/vincent-van-gogh/irises-1889(1).jpg",
+    "imageUrlHighRes": "https://uploads4.wikiart.org/00142/images/vincent-van-gogh/irises-1889(1).jpg!Large.jpg"
+  },
+  {
+    "wikiartId": "whistlers-mother-1871",
+    "title": "Whistlerova matka",
+    "artist": "James McNeill Whistler",
+    "year": 1871,
+    "style": "Realism",
+    "genre": "Portrait",
+    "imageUrl": "https://uploads8.wikiart.org/images/james-abbott-mcneill-whistler/arrangement-in-grey-and-black-no-1-1871.jpg",
+    "imageUrlHighRes": "https://uploads8.wikiart.org/00142/images/james-abbott-mcneill-whistler/arrangement-in-grey-and-black-no-1-1871.jpg!Large.jpg"
+  },
+  {
+    "wikiartId": "olympia-1863",
+    "title": "Olympie",
+    "artist": "Édouard Manet",
+    "year": 1863,
+    "style": "Realism",
+    "genre": "Nude painting",
+    "imageUrl": "https://uploads1.wikiart.org/images/edouard-manet/olympia-1863.jpg",
+    "imageUrlHighRes": "https://uploads1.wikiart.org/00142/images/edouard-manet/olympia-1863.jpg!Large.jpg"
+  },
+  {
+    "wikiartId": "the-card-players-1895",
+    "title": "Hráči karet",
+    "artist": "Paul Cézanne",
+    "year": 1895,
+    "style": "Post-Impressionism",
+    "genre": "Genre painting",
+    "imageUrl": "https://uploads8.wikiart.org/images/paul-cezanne/the-card-players-1895.jpg",
+    "imageUrlHighRes": "https://uploads8.wikiart.org/00142/images/paul-cezanne/the-card-players-1895.jpg!Large.jpg"
+  },
+  {
+    "wikiartId": "the-starry-night-over-the-rhone-1888",
+    "title": "Hvězdná noc nad Rhonou",
+    "artist": "Vincent van Gogh",
+    "year": 1888,
+    "style": "Post-Impressionism",
+    "genre": "Cityscape",
+    "imageUrl": "https://uploads6.wikiart.org/images/vincent-van-gogh/starry-night-over-the-rhone-1888.jpg",
+    "imageUrlHighRes": "https://uploads6.wikiart.org/00142/images/vincent-van-gogh/starry-night-over-the-rhone-1888.jpg!Large.jpg"
+  },
+  {
+    "wikiartId": "luncheon-on-the-grass-1863",
+    "title": "Snídaně v trávě",
+    "artist": "Édouard Manet",
+    "year": 1863,
+    "style": "Realism",
+    "genre": "Genre painting",
+    "imageUrl": "https://uploads5.wikiart.org/images/edouard-manet/the-luncheon-on-the-grass-1863.jpg",
+    "imageUrlHighRes": "https://uploads5.wikiart.org/00142/images/edouard-manet/the-luncheon-on-the-grass-1863.jpg!Large.jpg"
+  },
+  {
+    "wikiartId": "the-treachery-of-images-1929",
+    "title": "Zrada obrazů",
+    "artist": "René Magritte",
+    "year": 1929,
+    "style": "Surrealism",
+    "genre": "Symbolic painting",
+    "imageUrl": "https://uploads7.wikiart.org/images/rene-magritte/the-treachery-of-images-this-is-not-a-pipe-1929.jpg",
+    "imageUrlHighRes": "https://uploads7.wikiart.org/00142/images/rene-magritte/the-treachery-of-images-this-is-not-a-pipe-1929.jpg!Large.jpg"
+  },
+  {
+    "wikiartId": "bedroom-in-arles-1888",
+    "title": "Ložnice v Arles",
+    "artist": "Vincent van Gogh",
+    "year": 1888,
+    "style": "Post-Impressionism",
+    "genre": "Interior",
+    "imageUrl": "https://uploads1.wikiart.org/images/vincent-van-gogh/bedroom-in-arles-1888(1).jpg",
+    "imageUrlHighRes": "https://uploads1.wikiart.org/00142/images/vincent-van-gogh/bedroom-in-arles-1888(1).jpg!Large.jpg"
+  },
+  {
+    "wikiartId": "no-5-1948",
+    "title": "No. 5, 1948",
+    "artist": "Jackson Pollock",
+    "year": 1948,
+    "style": "Abstract Expressionism",
+    "genre": "Abstract",
+    "imageUrl": "https://uploads4.wikiart.org/images/jackson-pollock/no-5-1948.jpg",
+    "imageUrlHighRes": "https://uploads4.wikiart.org/00142/images/jackson-pollock/no-5-1948.jpg!Large.jpg"
+  },
+  {
+    "wikiartId": "woman-with-a-parasol-1875",
+    "title": "Žena se slunečníkem",
+    "artist": "Claude Monet",
+    "year": 1875,
+    "style": "Impressionism",
+    "genre": "Portrait",
+    "imageUrl": "https://uploads3.wikiart.org/images/claude-monet/woman-with-a-parasol-madame-monet-and-her-son-1875.jpg",
+    "imageUrlHighRes": "https://uploads3.wikiart.org/00142/images/claude-monet/woman-with-a-parasol-madame-monet-and-her-son-1875.jpg!Large.jpg"
+  },
+  {
+    "wikiartId": "the-elephant-celebes-1921",
+    "title": "Slon Celebes",
+    "artist": "Max Ernst",
+    "year": 1921,
+    "style": "Surrealism",
+    "genre": "Symbolic painting",
+    "imageUrl": "https://uploads8.wikiart.org/images/max-ernst/the-elephant-celebes-1921.jpg",
+    "imageUrlHighRes": "https://uploads8.wikiart.org/00142/images/max-ernst/the-elephant-celebes-1921.jpg!Large.jpg"
+  },
+  {
+    "wikiartId": "whaam-1963",
+    "title": "Whaam!",
+    "artist": "Roy Lichtenstein",
+    "year": 1963,
+    "style": "Pop Art",
+    "genre": "History painting",
+    "imageUrl": "https://uploads2.wikiart.org/images/roy-lichtenstein/whaam-1963.jpg",
+    "imageUrlHighRes": "https://uploads2.wikiart.org/00142/images/roy-lichtenstein/whaam-1963.jpg!Large.jpg"
+  }
+]
